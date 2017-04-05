@@ -6,6 +6,7 @@ As a frontend framework, geli uses Angular 4.
 * Official documentation: https://angular.io/docs/ts/latest/
 * Github: https://github.com/angular/angular
 * Awesome Angular 2/4 link list: https://github.com/AngularClass/awesome-angular
+* Angular CLI https://github.com/angular/angular-cli
 
 ## getting started
 * Quickstart Guide: https://angular.io/docs/js/latest/quickstart.html
