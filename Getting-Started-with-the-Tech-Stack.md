@@ -44,6 +44,7 @@ The backend of geli is driven by node.js and the express-framework
 * Awesome linklist: https://github.com/sindresorhus/awesome-nodejs
 
 ## getting started
+* Essential ES6: https://www.youtube.com/watch?v=CozSF5abcTA
 * Introduction to Node: The Fundamentals (84 minutes): https://egghead.io/courses/introduction-to-node-the-fundamentals
 * Getting started with express.js (75 minutes): https://www.youtube.com/watch?v=gnsO8-xJ8rs
 
