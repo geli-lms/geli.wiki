@@ -21,7 +21,7 @@ As a frontend framework, geli uses Angular 4.
 * Introduction to frontend testing / protractor (26 minutes): https://www.youtube.com/watch?v=wqEeYee47NQ
 
 ## Angular components
-* Building Angular 2 Components (41 minutes): https://egghead.io/courses/building-angular-2-components
+* Building Angular 2 Components (17 minutes): https://www.youtube.com/watch?v=hU8oxbwKesQ
 * Awesome linklist concerning Angular components: https://github.com/brillout/awesome-angular-components
 
 ## other references and links
@@ -45,7 +45,7 @@ The backend of geli is driven by node.js and the express-framework
 
 ## getting started
 * Introduction to Node: The Fundamentals (84 minutes): https://egghead.io/courses/introduction-to-node-the-fundamentals
-* Getting started with express.js (64 minutes): https://egghead.io/courses/getting-started-with-express-js
+* Getting started with express.js (75 minutes): https://www.youtube.com/watch?v=gnsO8-xJ8rs
 
 ## other references and links
 * Cheatsheet: https://github.com/azat-co/cheatsheets/tree/master/express4
@@ -61,3 +61,4 @@ The database behind geli is powered by MongoDB and mongoose.
 # Github / Open Source development
 
 * Awesome Github Cheat Sheet: https://github.com/tiimgreen/github-cheat-sheet
+* Ways to work with git / team organization: https://lucamezzalira.com/2014/03/10/git-flow-vs-github-flow/
