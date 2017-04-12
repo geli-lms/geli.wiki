@@ -59,7 +59,23 @@ The database behind geli is powered by MongoDB and mongoose.
 * Github: https://github.com/Automattic/mongoose
 * MongoDB in 30 minutes: https://www.youtube.com/watch?v=pWbMrx5rVBE -> then -> MongoDB with Mongoose (12 minutes): https://www.youtube.com/watch?v=5e1NEdfs4is
 
-# Github / Open Source development
+# Git(hub) / Open Source development
 
+## Branching Models
+* Github Flow: https://guides.github.com/introduction/flow/
+* Git Flow (and a comparisson with Github Flow): https://lucamezzalira.com/2014/03/10/git-flow-vs-github-flow/
+* Gitlab Flow: https://about.gitlab.com/2014/09/29/gitlab-flow/
+* Git Mainline: https://gitversion.readthedocs.io/en/latest/reference/mainline-development/
+
+## Discussion
+* http://stackoverflow.com/questions/18188492/what-are-the-pros-and-cons-of-git-flow-vs-github-flow
+* https://www.freshconsulting.com/git-development-workflows-git-flow-vs-github-flow/
+* http://stackoverflow.com/questions/2428722/git-branch-strategy-for-small-dev-team
+* https://barro.github.io/2016/02/a-succesful-git-branching-model-considered-harmful/
+* https://www.atlassian.com/git/tutorials/comparing-workflows
+
+## Github
 * Awesome Github Cheat Sheet: https://github.com/tiimgreen/github-cheat-sheet
+
+## Branching Strategies
 * Ways to work with git / team organization: https://lucamezzalira.com/2014/03/10/git-flow-vs-github-flow/
