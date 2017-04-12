@@ -76,6 +76,3 @@ The database behind geli is powered by MongoDB and mongoose.
 
 ## Github
 * Awesome Github Cheat Sheet: https://github.com/tiimgreen/github-cheat-sheet
-
-## Branching Strategies
-* Ways to work with git / team organization: https://lucamezzalira.com/2014/03/10/git-flow-vs-github-flow/
