@@ -8,7 +8,7 @@ As we use angular/material2 as our design components, which is still in developm
 
 ## Backend
 
-We use HTTP error codes to return error to the clients. Throwing an HTTP error is done by using exceptions, e.g.
+We use HTTP error codes to return errors to the clients. Throwing an HTTP error is done by using exceptions, e.g.
       throw new BadRequestError('No lecture ID was submitted.');
 
 
