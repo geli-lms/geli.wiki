@@ -3,6 +3,9 @@ _This block collects the best practices for the development of geli._
 
 ## Frontend
 
+As we use angular/material2 as our design components, which is still in development, we noticed during our development efforts that sometimes features are incomplete or not working as we needed. So we used plain CSS as a workaround, e.g. the lecture component with its list.
+
+
 ## Backend
 
 ## Other
