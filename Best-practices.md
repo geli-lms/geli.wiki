@@ -1,4 +1,4 @@
-### # Development
+# Development
 _This block collects the best practices for the development of geli._
 
 ## Frontend
