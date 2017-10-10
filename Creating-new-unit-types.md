@@ -41,3 +41,5 @@ export {ExampleUnit, IExampleUnitModel}
 ```
 
 # Step 3
+Implement your interface in the angular frontend. Create the implementation file in **/app/webFrontend/src/app/models**.
+Here you have to decide if your unit will be progressable, which means that your unit is able to provide a challenge for students.
