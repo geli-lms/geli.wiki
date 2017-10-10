@@ -42,4 +42,31 @@ export {ExampleUnit, IExampleUnitModel}
 
 # Step 3
 Implement your interface in the angular frontend. Create the implementation file in **/app/webFrontend/src/app/models**.
-Here you have to decide if your unit will be progressable, which means that your unit is able to provide a challenge for students.
+Here you have to decide if your unit will be progressable, which means that your unit is able to provide a challenge for students. For the example unit this implementation would look something like this:
+```typescript
+import {ICourse} from '../../../../../shared/models/ICourse';
+import {IExampleUnit} from '../../../../../shared/models/units/IExampleUnit';
+
+export class ExampleUnit implements IExampleUnit {
+  name: string;
+  description: string;
+  updatedAt: string;
+  createdAt: string;
+  _course: any;
+  _id: any;
+  type: string;
+  progressable: boolean;
+  weight: number;
+
+  unitData1: string;
+  unitData2: number;
+
+  constructor(_course: ICourse) {
+    this._course = _course;
+    this.progressable = false; // this.progressable = true; if this unit is progressable
+    this.weight = 0;
+  }
+}
+```
+
+# Additional steps for progressable units
