@@ -1,4 +1,5 @@
-_This page gathers guidelines, conventions and best practices about the style/design for geli's web frontend._
+_This page gathers guidelines, conventions and best practices about the style/design for geli's web frontend.
+We default to following Material Design's [style guide](https://material.io/guidelines/) (required reading)._
 
 
 ## Helpful Resources
