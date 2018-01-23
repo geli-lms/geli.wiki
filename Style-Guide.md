@@ -56,3 +56,30 @@ Example:
 ... should be implemented in one of the following places:
 * https://github.com/h-da/geli/tree/develop/app/webFrontend/src/app/shared
 * https://github.com/h-da/geli/tree/develop/app/webFrontend/src/styles
+
+## Nighttheme
+Use default background and text color, or add an appropriate color to nighttheme.
+```scss
+.nightTheme {
+  @include angular-material-theme($app-night-theme);
+  background-color: #303030;
+  color: #ffffff;
+
+  a:link:not(.mat-button):not(.logo) {
+    color: map-get($app-night-primary, A100)
+  }
+
+  a:visited:not(.mat-button):not(.logo) {
+    color: map-get($app-night-primary, A200)
+  }
+
+  mat-option.mat-selected {
+    color: map-get($app-night-primary, A100) !important;
+  }
+
+  .answers{
+    background-color: map-get($mat-grey, 800) !important;;
+  }
+}
+```
+https://github.com/h-da/geli/tree/develop/app/webFrontend/src/styles.scss
