@@ -1,6 +1,6 @@
-# Angular 4
+# Angular 5
 
-As a frontend framework, geli uses Angular 4.
+As a frontend framework, geli uses Angular 5. Soon it will be Angular 6.
 
 ## main links
 * Official documentation: https://angular.io/docs/ts/latest/
