@@ -71,5 +71,37 @@ export class ExampleUnit implements IExampleUnit {
 ```
 
 # Step 5 - Using the unit in the frontend
+## Creating new Unit-Form type
+1. Create your-type component in `unit-form` folder(for teacher edit). And also your-type component for students-view
+        Inject UnitFormService and FormBuilder in constructor.
+        unitFormService.headline sets Headline, unitFormService.unitInfoText sets Unit-Info-Text*
+2. Add new Type in `/app/webFrontend/src/app/shared/services/unit-factory.service.ts` (createNewUnit)
+3. (\*) __IF__ you want to add extra Buttons (ex: Fullscreen in Textmode) include your-type in `unit-form.component.ts` as ViewChild  (see other).
+      1. Add Button (important: `type="button"`, `ng-if` to your type) below in app-button-save-cancel your desired position
+      2- Connect your button action with ViewChild
+          ex: `(click)="freeTextUnitFormComponent.openFullscreen()`
+4. Include your-type in form below (ng-if type) and pass parameters (model)
+5. Register your-type controls in your-type.ts (ex: `this.unitForm.addControl('my_control_name', new FormControl(this.model.MYFIELD));` (this.model is your type model)
+       and pass model.field as default value. (Think about [form-validation](https://angular.io/guide/form-validation#reactive-form-validation), and read [Angular Reactive Forms](https://angular.io/guide/reactive-forms))
+6. In `your-type.component.html` write your form within `[formGroup]="unitForm"` element. eg: `<ng-container [formGroup]="unitForm">...</ng-container>`
+7. Write your form-html, form fields: `formControlName="my_control_name"`
+8. (\*)If you want actions (e.g validation) before submit, use async function `unitFormService.beforeSubmit = async () => {/*my checks here*/}`.
+       By returning false, the submit will canceled.
+
+__Achitecture:__
+```
+<unit-form> (holds the unitForm)
+  <general-info-form (for headline, name, description, visibility ) />
+  <type-specific-form (place everything type specific here) />
+  <buttons (create custom buttons on bottom of form)>
+    <left (left position from save/cancle) />
+     <right (right from save/cancle) />
+  </buttons>
+</unit-form>
+```
+
+
+(\*) Optional
+
 
 # Additional steps for progressable units
