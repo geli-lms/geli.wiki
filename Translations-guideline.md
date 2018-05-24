@@ -16,6 +16,9 @@ If you work at a part or component of geli, please follow the next steps:
 * if there are translations missing or wrong -> add or correct it !
 
 ## Examples
+Feel free to extend the esamples. ;-)
 * HTML:
 {{ 'common.cancel' | translate }}
 * TS:
+import: import {TranslateService} from '@ngx-translate/core';
+
