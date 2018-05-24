@@ -88,15 +88,15 @@ export class ExampleUnit implements IExampleUnit {
 8. (\*)If you want actions (e.g validation) before submit, use async function `unitFormService.beforeSubmit = async () => {/*my checks here*/}`.
        By returning false, the submit will canceled.
 
-__Achitecture:__
-```
-<unit-form> (holds the unitForm)
-  <general-info-form (for headline, name, description, visibility ) />
-  <type-specific-form (place everything type specific here) />
-  <buttons (create custom buttons on bottom of form)>
-    <left (left position from save/cancle) />
-     <right (right from save/cancle) />
-  </buttons>
+__Architecture:__
+```html
+<unit-form> <!-- holds the unitForm -->
+    <general-info-form/> <!-- for headline, name, description, visibility -->
+    <type-specific-form/> <!-- place everything type specific here -->
+    <buttons> <!-- create custom buttons on bottom of form -->
+        <left>  <!-- left position from save/cancel --> </left>
+        <right> <!-- right from save/cancel --> </right>
+    </buttons>
 </unit-form>
 ```
 
