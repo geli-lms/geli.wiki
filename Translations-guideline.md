@@ -1,6 +1,16 @@
-for Translations:
+_This page gathers guielines and conventions for translations within geli.
+
+## Translation files
 you can find the translation files here: 
-English:
-/app/Webfrontend/src/assets/i18n/en.json
-German:
-/app/Webfrontend/src/assets/i18n/de.json
+* English: /app/Webfrontend/src/assets/i18n/en.json
+* German: /app/Webfrontend/src/assets/i18n/de.json
+
+## Guideline
+If you work at a part or component of geli, please follow the next steps:
+* DO NOT hardcode any texts in one language
+* use the translate pipe and attributes for texts in frontend
+* search first in the xy.json if the translation attribute already exists
+* the translation files are sorted alphabetically at the moment -> please keep this sorting !
+* also the translation jsons contain a hierarchy -> please use
+* most important: if you add one translation to a json, complete the other jsons also ! (if you are not able to translate an expression in any language, please note the english version nontheless and report the line to another team member for translation.)
+* if there are translations missing or wrong -> add or correct it !
