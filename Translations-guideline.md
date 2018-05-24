@@ -14,3 +14,8 @@ If you work at a part or component of geli, please follow the next steps:
 * also the translation jsons contain a hierarchy -> please use
 * most important: if you add one translation to a json, complete the other jsons also ! (if you are not able to translate an expression in any language, please note the English version nontheless and report the line to another team member for translation.)
 * if there are translations missing or wrong -> add or correct it !
+
+## Examples
+* HTML:
+{{ 'common.cancel' | translate }}
+* TS:
