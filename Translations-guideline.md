@@ -18,7 +18,9 @@ If you work at a part or component of geli, please follow the next steps:
 ## Examples
 Feel free to extend the esamples. ;-)
 * HTML:
+```tml
 {{ 'common.cancel' | translate }}
+```
 * TS:
 import: import {TranslateService} from '@ngx-translate/core';
 
