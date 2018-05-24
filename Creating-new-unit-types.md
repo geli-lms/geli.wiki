@@ -76,7 +76,7 @@ export class ExampleUnit implements IExampleUnit {
     1. Inject `UnitFormService` and `FormBuilder` in constructor.
     2. Use `unitFormService.headline` to set the headline and `unitFormService.unitInfoText` for info text, both displayed by the `unit-general-info-form` component.
 2. Add new type to `createNewUnit` in [unit-factory.service.ts](https://github.com/h-da/geli/blob/develop/app/webFrontend/src/app/shared/services/unit-factory.service.ts).
-3. _(Optional)_ __IF__ you want to add extra buttons (e.g. fullscreen for the `'free-text'` type) include `your-type` in [unit-form.component.ts](https://github.com/h-da/geli/blob/develop/app/webFrontend/src/app/unit/unit-form/unit-form.component.ts) as `ViewChild` (see the existing components for examples).
+3. _(Optional)_ __IF__ you want to add extra buttons (e.g. fullscreen for the `'free-text'` type) include `your-type` in [unit-form.component.ts](https://github.com/h-da/geli/blob/develop/app/webFrontend/src/app/unit/unit-form/unit-form.component.ts) as `ViewChild` (see the existing components).
     1. Add Button (important: `type="button"`, `ng-if` to your type) below in `app-button-save-cancel` your desired position.
     2. Connect your button action with `ViewChild`.
         E.g.: `(click)="freeTextUnitFormComponent.openFullscreen()`
