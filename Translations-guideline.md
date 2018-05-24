@@ -1,4 +1,4 @@
-_This page gathers guielines and conventions for translations within geli.
+_This page gathers guidelines and conventions for translations within geli._
 
 ## Translation files
 You can find the translation files here: 
