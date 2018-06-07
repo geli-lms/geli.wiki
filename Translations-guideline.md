@@ -28,7 +28,7 @@ Feel free to extend the esamples. ;-)
 ```tml
  const lang = localStorage.getItem('lang') || this.translate.getBrowserLang() || this.translate.getDefaultLang();
  this.translate.use(lang);
-```tml
+```
 * user translate:
 ```tml
  this.translate.get(['common.content', 'common.general']).subscribe((t: string) => {
