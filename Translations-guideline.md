@@ -22,5 +22,18 @@ Feel free to extend the esamples. ;-)
 {{ 'common.cancel' | translate }}
 ```
 * TS:
-import: import {TranslateService} from '@ngx-translate/core';
+* import: import {TranslateService} from '@ngx-translate/core';
+* add "public translate: TranslateService" to constructor
+* add the following initialization to ngOnInit():
+```tml
+ const lang = localStorage.getItem('lang') || this.translate.getBrowserLang() || this.translate.getDefaultLang();
+ this.translate.use(lang);
+```tml
+* user translate:
+```tml
+ this.translate.get(['common.content', 'common.general']).subscribe((t: string) => {
+      this.tabs.push({ path: '.', label: t['common.general'] }); 
+      this.tabs.push({ path: 'content', label: t['common.content'] });
+});
+```tml
 
