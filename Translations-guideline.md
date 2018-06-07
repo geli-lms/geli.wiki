@@ -35,5 +35,5 @@ Feel free to extend the esamples. ;-)
       this.tabs.push({ path: '.', label: t['common.general'] }); 
       this.tabs.push({ path: 'content', label: t['common.content'] });
 });
-```tml
+```
 
