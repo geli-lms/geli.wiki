@@ -1,4 +1,4 @@
-# FrontEnd Documentation
+
 ## What needs documentation?
 All Components (especially the shared-components) should start with a small header with a basic overview of the purpose and functionality of said component. An example of how to include this component should be added with the "@example"-tag.
 
